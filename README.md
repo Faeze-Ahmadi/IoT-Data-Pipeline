@@ -1,2 +1,8 @@
-# IoT-Data-Pipeline
-This project builds an IoT data pipeline that covers data collection, cleaning, preprocessing, and training a machine learning model. It uses sensor data (e.g., temperature, humidity) to make predictions, and the model is saved in ONNX format for easy deployment across platforms.
+# IoT Data Pipeline Project
+This project is a complete system for collecting, processing, modeling, and predicting IoT sensor data. The goal is to create a data pipeline that collects environmental data, such as temperature, humidity, and air quality, from sensors, cleans and preprocesses it, and then uses machine learning models to make predictions like temperature or air quality.
+The project includes the following steps:
+1. Collecting data from various sources or simulating sensor data.
+2. Cleaning and preprocessing the data.
+3. Training a machine learning model.
+4. Saving the trained model in ONNX format.
+5. Evaluating the model’s accuracy and visualizing the results.
