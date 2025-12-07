@@ -16,13 +16,10 @@ class DataHandler:
             print(f"Error: {e}")
     
     def preprocess_data(self):
-
-        """Preprocess data (e.g., handling missing values)."""
-        
+        """Preprocess data (e.g., handling missing values)."""  
         if self.data is not None:
             numeric_columns = self.data.select_dtypes(include=['number'])
 
-            
             self.data[numeric_columns.columns] = numeric_columns.fillna(numeric_columns.mean())
             
             print("Data preprocessed.")

@@ -6,3 +6,7 @@ The project includes the following steps:
 3. Training a machine learning model.
 4. Saving the trained model in ONNX format.
 5. Evaluating the model’s accuracy and visualizing the results.
+
+## Dataset
+This project uses the **UCI Air Quality Dataset** for environmental sensor data. You can download the dataset from the following link:
+- [UCI Air Quality Dataset](https://archive.ics.uci.edu/ml/datasets/air%2Bquality)
